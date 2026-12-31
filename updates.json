@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "publisher": "Delta Aplikasi Update",
+  "updated_at": "2026-12-31",
+  "apps": {
+    "delta-acrylic": {
+      "name": "Delta Acrylic",
+      "latest_version": "2.1.0",
+      "release_date": "2026-12-31",
+      "update_type": "installer",
+      "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.1.0/Delta_Acrylic_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.1.0/Delta_Acrylic_Setup.exe",
+      "sha256": "58931508ad7f8bca743e2243da1eaafffe0f2165298bf48086fc118412dc3221",
+      "size_bytes": 13828096,
+      "force_update": true,
+      "changelog": [
+        "Rilis pembaruan Delta Acrylic."
+      ]
+    }
+  }
+}
