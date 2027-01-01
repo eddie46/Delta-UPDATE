@@ -20,18 +20,21 @@
       ]
     },
     "delta-update": {
-      "name": "delta-update",
-      "latest_version": "1.0.0",
+      "name": "Delta Update",
+      "latest_version": "2.2.0",
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v1.0.0/DeltaUpdateStudio_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v1.0.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "db837fb7e4904b45ff8fa30af2931d10844e8fb87b6e53fe14251794354d91f5",
-      "size_bytes": 10350080,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.2.0/DeltaUpdateStudio_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.2.0/DeltaUpdateStudio_Setup.exe",
+      "sha256": "ce8e893bf7a685a8f60a88783a0702af7d78edb3a46a8457378aa2f71a698032",
+      "size_bytes": 10356224,
       "force_update": true,
       "changelog": [
-        "Rilis perdana."
+        "Penambahan tab Beranda dengan Welcome Splash Banner dan tombol putar ulang splash screen.",
+        "Desain minimalis dengan dark titlebar Windows 11 serta icon panah atas-bawah di taskbar.",
+        "Pemisahan tab Installer, Update, dan Riwayat dengan tombol icon Copy link.",
+        "Auto-detect versi .exe, badge perbandingan versi, dan dukungan self-auto-update."
       ]
     }
   }
