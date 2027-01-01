@@ -42,23 +42,22 @@
     },
     "wave-id": {
       "name": "Wave-id",
-      "latest_version": "1.0.11",
+      "latest_version": "1.0.12",
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/wave-id-v1.0.11/RPhoneV3-1.0.11-Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/wave-id-v1.0.11/RPhoneV3-1.0.11-Setup.exe",
-      "sha256": "56696da1016510726f5319a201633369646a76f6c2f2fef7d2e16c8fc122a429",
-      "size_bytes": 89310603,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/wave-id-v1.0.12/RPhoneV3-1.0.12-Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/wave-id-v1.0.12/RPhoneV3-1.0.12-Setup.exe",
+      "sha256": "3e2254314cadfb07f2f76f24b8b5b98f62aa0b2216756cb0e102c0e86df55c36",
+      "size_bytes": 89314102,
       "force_update": true,
       "primary_tag": "wave-id-v1.0.11",
       "changelog": [
-        "\"changelog\": [",
-        "\"Sistem Auto-Update GitHub otomatis (deteksi sebelum login + Login Gate + tombol Cek Update manual)\",",
-        "\"Unduhan streaming dengan progress bar (MB, MB/s, Batal) \u0026 verifikasi 3 lapis (ukuran, header EXE/MSI, SHA-256)\",",
-        "\"Installer baru mode EXE bertema gelap R-Phone V3 dengan dukungan update silent \u0026 restart otomatis\",",
-        "\"Pembersihan otomatis file bekas update saat startup \u0026 uninstaller bersih 100%\"",
-        "]"
+        "Pembaruan R-Phone V3 PC v1.0.12:",
+        "- Perbaikan parser manifest auto-update agar mendukung format apps object (wave-id)",
+        "- Deteksi pembaruan otomatis sebelum login + pengaman Login Gate",
+        "- Verifikasi 3 lapis (ukuran file, header EXE/MSI, SHA-256) \u0026 pembersihan otomatis folder _updates",
+        "- Tampilan installer baru mode EXE bertema gelap modern R-Phone V3"
       ]
     }
   }
