@@ -9,11 +9,11 @@
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.1.0/DeltaAcrylic_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.1.0/DeltaAcrylic_Setup.exe",
-      "sha256": "",
-      "size_bytes": 14889779,
-      "force_update": false,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/DeltaUpdateStudio_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/DeltaUpdateStudio_Setup.exe",
+      "sha256": "b0ed083054f5a0f02ba39fbc6e6612e666b0987aa354a5e21befd4e834f7a306",
+      "size_bytes": 10351616,
+      "force_update": true,
       "changelog": [
         "Penambahan preset ketebalan akrilik 2mm sampai 20mm.",
         "Dukungan pembaruan otomatis melalui Installer Setup."
@@ -31,9 +31,10 @@
       "size_bytes": 10351616,
       "force_update": true,
       "changelog": [
-        "v2.6.0 (2027-01-01)",
-        "Perbaikan sinkronisasi updates.json live dari GitHub sebelum publish agar versi aplikasi lain (delta-acrylic, dll.) tidak ikut berubah.",
-        "Sinkronisasi otomatis updates.json dari GitHub saat aplikasi dibuka."
+        "Penambahan tab Beranda dengan Welcome Splash Banner dan tombol putar ulang splash screen.",
+        "Desain minimalis dengan dark titlebar Windows 11 serta icon panah atas-bawah di taskbar.",
+        "Pemisahan tab Installer, Update, dan Riwayat dengan tombol icon Copy link.",
+        "Auto-detect versi .exe, badge perbandingan versi, dan dukungan self-auto-update."
       ]
     }
   }
