@@ -30,7 +30,7 @@
       "sha256": "f7c5b53a1bae0c633073e3c296222c592c7356df3d4d72cbf7aa751fca472d37",
       "size_bytes": 15781888,
       "force_update": true,
-      "primary_tag": "delta-update-v2.7.0",
+      "primary_tag": "delta-update-v2.8.0",
       "changelog": [
         "Penambahan fitur 🛡 Jadikan File Utama di tab Riwayat untuk melindungi rilis tertentu tanpa upload ulang.",
         "Penambahan modal 📖 Panduan (?) beserta generator Prompt Auto-Update untuk aplikasi lain.",
