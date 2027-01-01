@@ -21,21 +21,18 @@
     },
     "delta-update": {
       "name": "Delta Update",
-      "latest_version": "2.8.0",
+      "latest_version": "2.9.0",
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.8.0/DeltaUpdateStudio_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.8.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "f7c5b53a1bae0c633073e3c296222c592c7356df3d4d72cbf7aa751fca472d37",
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.9.0/DeltaUpdateStudio_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.9.0/DeltaUpdateStudio_Setup.exe",
+      "sha256": "32a795bee46f7567f5e9151a018b7e3d425864ec5b3bff4ee583db9f7f971beb",
       "size_bytes": 15781888,
       "force_update": true,
       "primary_tag": "delta-update-v2.8.0",
       "changelog": [
-        "Penambahan fitur 🛡 Jadikan File Utama di tab Riwayat untuk melindungi rilis tertentu tanpa upload ulang.",
-        "Penambahan modal 📖 Panduan (?) beserta generator Prompt Auto-Update untuk aplikasi lain.",
-        "Pembaruan antarmuka DeltaUpdateStudio_Setup.exe menggunakan Go WebView2 dark mode + dialog progress saat Publish.",
-        "Penyeragaman palet warna solid sesuai DESIGN.md (bebas gradasi dan neon glow)."
+        "versi baru"
       ]
     }
   }
