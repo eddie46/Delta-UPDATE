@@ -5,15 +5,15 @@
   "apps": {
     "delta-acrylic": {
       "name": "Delta Acrylic",
-      "latest_version": "2.4.0",
+      "latest_version": "2.5.0",
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.1.0/DeltaAcrylic_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.1.0/DeltaAcrylic_Setup.exe",
-      "sha256": "",
-      "size_bytes": 14889779,
-      "force_update": false,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/DeltaUpdateStudio_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/DeltaUpdateStudio_Setup.exe",
+      "sha256": "b0ed083054f5a0f02ba39fbc6e6612e666b0987aa354a5e21befd4e834f7a306",
+      "size_bytes": 10351616,
+      "force_update": true,
       "changelog": [
         "Penambahan preset ketebalan akrilik 2mm sampai 20mm.",
         "Dukungan pembaruan otomatis melalui Installer Setup."
@@ -27,12 +27,14 @@
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
       "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.5.0/DeltaUpdateStudio_Setup.exe",
       "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.5.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "2da41957a9b55bfdd09a8256fab3dd6d3612aeae2420208e6a9b07df3320017a",
-      "size_bytes": 10350080,
-      "force_update": true,
+      "sha256": "",
+      "size_bytes": 0,
+      "force_update": false,
       "changelog": [
-        "v2.5.0 (2027-01-01)",
-        "Perbaikan proses self-update silent (/SILENT) dengan retry penulisan file dan penutupan paksa proses lama jika file .exe masih terkunci."
+        "Penambahan tab Beranda dengan Welcome Splash Banner dan tombol putar ulang splash screen.",
+        "Desain minimalis dengan dark titlebar Windows 11 serta icon panah atas-bawah di taskbar.",
+        "Pemisahan tab Installer, Update, dan Riwayat dengan tombol icon Copy link.",
+        "Auto-detect versi .exe, badge perbandingan versi, dan dukungan self-auto-update."
       ]
     }
   }
