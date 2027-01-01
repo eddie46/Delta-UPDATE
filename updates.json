@@ -1,29 +1,24 @@
 {
   "schema_version": "1.2",
   "publisher": "Delta Aplikasi Update",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "apps": {
     "delta-acrylic": {
       "name": "Delta Acrylic",
-      "latest_version": "2.5.0",
+      "latest_version": "2.5.1",
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/Delta_Acrylic_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/Delta_Acrylic_Setup.exe",
-      "sha256": "29fcfee5c4d3ec25c23a425bd1e2df0396e39d0df2796cfccb765daaaeb4f537",
-      "size_bytes": 13697024,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.1/Delta_Acrylic_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.1/Delta_Acrylic_Setup.exe",
+      "sha256": "ae32d78a249878681982b5497d9edc87c55971966f96607989c4b67883dcbc94",
+      "size_bytes": 13699584,
       "force_update": true,
       "primary_tag": "delta-acrylic-v2.5.0",
       "changelog": [
-        "Pembaruan Delta Acrylic v2.5.0:",
-        "- Auto-Update langsung dari server (startup \u0026 menu Cek Update)",
-        "- Pilihan Konstruksi Box baru: Tertutup Rapat, Tanpa Tutup, Tutup Lepas-Pasang, dan Tutup Geser (Sliding) + Sekat Dalam (Divider)",
-        "- Pengaturan jumlah Baut T-Slot (M3/M4) \u0026 Slot Tab Akrilik secara keseluruhan maupun Per Sisi",
-        "- Kalkulator Biaya / HPP \u0026 Estimasi Harga Jual otomatis (siap salin ke WhatsApp)",
-        "- Preset Ukuran Meja Laser (K40 300x200 hingga 1200x900, A4, A3) \u0026 susunan panel hemat bahan",
-        "- Fitur Copy-Paste (Ctrl+C / Ctrl+V), Duplikat Deret (Grid Array), dan Simpan Preset Custom",
-        "- Kustomisasi Teks penuh (semua font Windows, Bold/Italic, ukuran mulai 0.2 mm) \u0026 Panel Properti Komponen yang lebih mudah dipahami"
+        "Pembaruan Delta Acrylic v2.5.1:",
+        "- Menahan masuk ke menu utama setelah login apabila pembaruan terdeteksi (dialog update tampil di layar login)",
+        "- Prefetch manifest pembaruan secara senyap saat layar login terbuka agar pengecekan lebih cepat"
       ]
     },
     "delta-update": {
