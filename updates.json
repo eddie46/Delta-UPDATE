@@ -27,9 +27,10 @@
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
       "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.7.0/DeltaUpdateStudio_Setup.exe",
       "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.7.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "599e65882fb67771848c88ae0cc9af0d3889f65a48ff6cfe0e447907323c6d92",
-      "size_bytes": 10357248,
+      "sha256": "4d5ecd55cdd587104ea7ae3533802d9b9477a4cc33031918bc4ddca43b43e2c4",
+      "size_bytes": 10372096,
       "force_update": true,
+      "primary_tag": "delta-update-v2.7.0",
       "changelog": [
         "v2.7.0 (2027-01-01)",
         "Penambahan opsi hapus versi lama otomatis di GitHub setelah publish berhasil.",
