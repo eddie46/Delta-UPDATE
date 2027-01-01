@@ -39,6 +39,27 @@
         "v2.11.0 (2027-01-01)",
         "Penambahan fitur Edit Password User langsung dari Panel Admin (✎ Edit) melalui Supabase Edge Function admin-reset-password yang aman."
       ]
+    },
+    "wave-id": {
+      "name": "Wave-id",
+      "latest_version": "1.0.11",
+      "release_date": "2027-01-01",
+      "update_type": "installer",
+      "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/wave-id-v1.0.11/RPhoneV3-1.0.11-Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/wave-id-v1.0.11/RPhoneV3-1.0.11-Setup.exe",
+      "sha256": "56696da1016510726f5319a201633369646a76f6c2f2fef7d2e16c8fc122a429",
+      "size_bytes": 89310603,
+      "force_update": true,
+      "primary_tag": "wave-id-v1.0.11",
+      "changelog": [
+        "\"changelog\": [",
+        "\"Sistem Auto-Update GitHub otomatis (deteksi sebelum login + Login Gate + tombol Cek Update manual)\",",
+        "\"Unduhan streaming dengan progress bar (MB, MB/s, Batal) \u0026 verifikasi 3 lapis (ukuran, header EXE/MSI, SHA-256)\",",
+        "\"Installer baru mode EXE bertema gelap R-Phone V3 dengan dukungan update silent \u0026 restart otomatis\",",
+        "\"Pembersihan otomatis file bekas update saat startup \u0026 uninstaller bersih 100%\"",
+        "]"
+      ]
     }
   }
 }
