@@ -14,7 +14,7 @@
       "sha256": "ae32d78a249878681982b5497d9edc87c55971966f96607989c4b67883dcbc94",
       "size_bytes": 13699584,
       "force_update": true,
-      "primary_tag": "delta-acrylic-v2.5.0",
+      "primary_tag": "delta-acrylic-v2.5.1",
       "changelog": [
         "Pembaruan Delta Acrylic v2.5.1:",
         "- Menahan masuk ke menu utama setelah login apabila pembaruan terdeteksi (dialog update tampil di layar login)",
