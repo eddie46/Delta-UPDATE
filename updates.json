@@ -27,9 +27,9 @@
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
       "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.5.0/DeltaUpdateStudio_Setup.exe",
       "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.5.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "",
-      "size_bytes": 0,
-      "force_update": false,
+      "sha256": "b0ed083054f5a0f02ba39fbc6e6612e666b0987aa354a5e21befd4e834f7a306",
+      "size_bytes": 10351616,
+      "force_update": true,
       "changelog": [
         "Penambahan tab Beranda dengan Welcome Splash Banner dan tombol putar ulang splash screen.",
         "Desain minimalis dengan dark titlebar Windows 11 serta icon panah atas-bawah di taskbar.",
