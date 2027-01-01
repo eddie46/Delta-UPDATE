@@ -32,7 +32,10 @@
       "force_update": true,
       "primary_tag": "delta-update-v2.8.0",
       "changelog": [
-        "versi baru"
+        "v2.12.0 (2027-01-01)",
+        "Peningkatan versi rilis ke 2.12.0 (FileVersion: 2.12.0.0).",
+        "v2.11.0 (2027-01-01)",
+        "Penambahan fitur Edit Password User langsung dari Panel Admin (✎ Edit) melalui Supabase Edge Function admin-reset-password yang aman."
       ]
     }
   }
