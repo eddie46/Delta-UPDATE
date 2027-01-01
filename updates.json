@@ -9,14 +9,21 @@
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/DeltaUpdateStudio_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "b0ed083054f5a0f02ba39fbc6e6612e666b0987aa354a5e21befd4e834f7a306",
-      "size_bytes": 10351616,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/Delta_Acrylic_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-acrylic-v2.5.0/Delta_Acrylic_Setup.exe",
+      "sha256": "29fcfee5c4d3ec25c23a425bd1e2df0396e39d0df2796cfccb765daaaeb4f537",
+      "size_bytes": 13697024,
       "force_update": true,
+      "primary_tag": "delta-acrylic-v2.5.0",
       "changelog": [
-        "Penambahan preset ketebalan akrilik 2mm sampai 20mm.",
-        "Dukungan pembaruan otomatis melalui Installer Setup."
+        "Pembaruan Delta Acrylic v2.5.0:",
+        "- Auto-Update langsung dari server (startup \u0026 menu Cek Update)",
+        "- Pilihan Konstruksi Box baru: Tertutup Rapat, Tanpa Tutup, Tutup Lepas-Pasang, dan Tutup Geser (Sliding) + Sekat Dalam (Divider)",
+        "- Pengaturan jumlah Baut T-Slot (M3/M4) \u0026 Slot Tab Akrilik secara keseluruhan maupun Per Sisi",
+        "- Kalkulator Biaya / HPP \u0026 Estimasi Harga Jual otomatis (siap salin ke WhatsApp)",
+        "- Preset Ukuran Meja Laser (K40 300x200 hingga 1200x900, A4, A3) \u0026 susunan panel hemat bahan",
+        "- Fitur Copy-Paste (Ctrl+C / Ctrl+V), Duplikat Deret (Grid Array), dan Simpan Preset Custom",
+        "- Kustomisasi Teks penuh (semua font Windows, Bold/Italic, ukuran mulai 0.2 mm) \u0026 Panel Properti Komponen yang lebih mudah dipahami"
       ]
     },
     "delta-update": {
