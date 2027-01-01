@@ -21,20 +21,21 @@
     },
     "delta-update": {
       "name": "Delta Update",
-      "latest_version": "2.7.0",
+      "latest_version": "2.8.0",
       "release_date": "2027-01-01",
       "update_type": "installer",
       "installer_args": "/SILENT /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
-      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.7.0/DeltaUpdateStudio_Setup.exe",
-      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.7.0/DeltaUpdateStudio_Setup.exe",
-      "sha256": "4d5ecd55cdd587104ea7ae3533802d9b9477a4cc33031918bc4ddca43b43e2c4",
-      "size_bytes": 10372096,
+      "installer_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.8.0/DeltaUpdateStudio_Setup.exe",
+      "download_url": "https://github.com/eddie46/Delta-UPDATE/releases/download/delta-update-v2.8.0/DeltaUpdateStudio_Setup.exe",
+      "sha256": "f7c5b53a1bae0c633073e3c296222c592c7356df3d4d72cbf7aa751fca472d37",
+      "size_bytes": 15781888,
       "force_update": true,
       "primary_tag": "delta-update-v2.7.0",
       "changelog": [
-        "v2.7.0 (2027-01-01)",
-        "Penambahan opsi hapus versi lama otomatis di GitHub setelah publish berhasil.",
-        "Penambahan tombol ikon Hapus (🗑) pada tabel Riwayat untuk membersihkan release \u0026 tag lama secara manual."
+        "Penambahan fitur 🛡 Jadikan File Utama di tab Riwayat untuk melindungi rilis tertentu tanpa upload ulang.",
+        "Penambahan modal 📖 Panduan (?) beserta generator Prompt Auto-Update untuk aplikasi lain.",
+        "Pembaruan antarmuka DeltaUpdateStudio_Setup.exe menggunakan Go WebView2 dark mode + dialog progress saat Publish.",
+        "Penyeragaman palet warna solid sesuai DESIGN.md (bebas gradasi dan neon glow)."
       ]
     }
   }
